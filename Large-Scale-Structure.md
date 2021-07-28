@@ -41,4 +41,4 @@ DES Y3 Papers: https://www.darkenergysurvey.org/des-year-3-cosmology-results-pap
 
 ### DES Y3 Results:
 
-- **Dark Energy Survey Year 3 Results: A 2.7%measurement of Baryon Acoustic Oscillation distancescale at redshift 0.835**: https://arxiv.org/pdf/2107.04646.pdf
+- Dark Energy Survey Year 3 Results: A 2.7%measurement of Baryon Acoustic Oscillation distancescale at redshift 0.835: https://arxiv.org/pdf/2107.04646.pdf
