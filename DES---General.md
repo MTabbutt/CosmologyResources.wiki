@@ -2,6 +2,9 @@
 
 https://www.darkenergysurvey.org/des-year-3-cosmology-results-papers/
 
+- **DES Data Release 1:** https://arxiv.org/pdf/1801.03181.pdf
+- **DES Data Release 2:** https://arxiv.org/pdf/2101.05765.pdf
+
 ___
 
 # DES-General
