@@ -21,4 +21,4 @@ See the pages to the right for the main topics which currently include:
 - **LSST-General:** 
 - **OtherSurveys:** 
 
-#### Clicking into one of these directories will take you to a page similar to this one that will have more information about the topic and what is included. The pages prioritize providing links to content (to minimize memory usage of this repo), however, for content without a link such as slides, personal plots, etc, there are corresponding directories in the code repository that houses this extra content. 
+#### Clicking into one of these links on the right will take you to a page similar to this one that will have more information about the topic and what is included. The pages prioritize providing links to content (to minimize memory usage of this repo), however, for content without a link such as slides, personal plots, etc, there are corresponding directories in the code repository that houses this extra content. 
