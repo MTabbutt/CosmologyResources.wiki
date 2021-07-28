@@ -25,4 +25,14 @@ Credit: https://www.darkenergysurvey.org/supporting-science/large-scale-structur
 
 Redmine page (login requred): https://cdcvs.fnal.gov/redmine/projects/des-lss/wiki
 
+DES Y3 Papers: https://www.darkenergysurvey.org/des-year-3-cosmology-results-papers/
+
+### DES 3x2 Point Analyses
+
+"An analysis of large-scale structure combining three two-point correlation functions (3x2pt): (i) cosmic shear using source galaxies, (ii) galaxy clustering, and (iii) the cross-correlation of source galaxy shear with lens galaxy positions, galaxy–galaxy lensing."
+
+- **DES Y3KP - 3x2 pt Analysis:** https://arxiv.org/pdf/2105.13549.pdf
+
+### DES Y3 Results:
+
 - **Dark Energy Survey Year 3 Results: A 2.7%measurement of Baryon Acoustic Oscillation distancescale at redshift 0.835**: https://arxiv.org/pdf/2107.04646.pdf
