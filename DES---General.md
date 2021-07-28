@@ -1,5 +1,9 @@
 # todo - FIX
 
+https://www.darkenergysurvey.org/des-year-3-cosmology-results-papers/
+
+___
+
 # DES-General
 
 A repository of General DES things as well as smaller subtopics such as the DeepFields
