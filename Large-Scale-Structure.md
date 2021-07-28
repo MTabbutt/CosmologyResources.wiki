@@ -25,6 +25,7 @@ ___
 - https://en.wikipedia.org/wiki/Observable_universe#Large-scale_structure
 
 ___ 
+<img src="https://github.com/MTabbutt/CosmologyResources/blob/main/images/DES_Y3_3x2_result.png" width=300 align=right>
 
 ## 2. DES Large Scale Structure: 
 
