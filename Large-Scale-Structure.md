@@ -17,6 +17,8 @@ ___
 
 #### Review Articles:
 - Exploiting Cross Correlations and Joint Analyses: https://arxiv.org/pdf/1309.5388.pdf
+- Growth of Cosmic Structure:Probing Dark Energy Beyond Expansion: https://arxiv.org/pdf/1309.5385.pdf
+- Large-Scale Galaxy Bias: https://arxiv.org/pdf/1611.09787.pdf
 
 #### Online Resources:
 - https://www.darkenergysurvey.org/supporting-science/large-scale-structure/
