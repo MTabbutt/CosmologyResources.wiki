@@ -8,6 +8,8 @@ Large Scale Structure also tells us about dark energy. Most theoretical models o
 
 Credit: https://www.darkenergysurvey.org/supporting-science/large-scale-structure/
 
+___ 
+
 ## 1. General LSS Resources: 
 
 #### Textbooks:
@@ -20,6 +22,7 @@ Credit: https://www.darkenergysurvey.org/supporting-science/large-scale-structur
 - https://www.darkenergysurvey.org/supporting-science/large-scale-structure/
 - https://en.wikipedia.org/wiki/Observable_universe#Large-scale_structure
 
+___ 
 
 ## 2. DES Large Scale Structure: 
 
