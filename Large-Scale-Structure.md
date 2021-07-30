@@ -24,6 +24,11 @@ ___
 - https://www.darkenergysurvey.org/supporting-science/large-scale-structure/
 - https://en.wikipedia.org/wiki/Observable_universe#Large-scale_structure
 
+#### Recorded Seminars:
+
+- **Growth of Structure seminar series**: https://growthofstructure.sites.ucsc.edu/
+Six week summer webinar series on the growth of structure over cosmic time. Special attention to the sigma-8 tension and presentation of recent survey results. Each seminar is 90 min, with 1/3 introduction to the topic and 2/3 as two presentations on the topics. Topics include: _Cosmic Microwave Background (CMB), Clusters, Cosmic Shear, Lensing+Clustering, Theory, and Redshift Space Distortions (RSD)_.
+
 ___ 
 <img src="https://github.com/MTabbutt/CosmologyResources/blob/main/images/DES_Y3_3x2_result.png" width=300 align=right>
 
