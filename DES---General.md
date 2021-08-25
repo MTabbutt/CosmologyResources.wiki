@@ -29,4 +29,5 @@ A repository of General DES things as well as smaller subtopics such as the Deep
 ## 2. Science Releases:
   https://cdcvs.fnal.gov/redmine/projects/des-sci-release/wiki
   
-  - DR2: https://arxiv.org/abs/2101.05765
+  - DR2: https://arxiv.org/abs/2101.05765 (Year 6)
+  - DR1: https://arxiv.org/pdf/1801.03181.pdf (Year 3)
