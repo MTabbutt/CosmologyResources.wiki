@@ -7,6 +7,9 @@ Over the past few decades, astronomical observations have contributed to several
 
 Currently, our research group focuses on construction, operations, and data analysis for wide-area, time-domain optical and near-infrared imaging surveys of the night sky. We often combine our optical survey data with other data sets to conduct multiwavelength and multimessenger analyses.
 
+## Activities: 
+Weekly Cosmology Journal Club (multi-group): https://cmb.physics.wisc.edu/journal-club/
+
 ## About this wiki:
 
 It is a collection of Cosmology and Astrophysics resources including: papers, slides, tutorials, code docs, how-to's, etc as well as a description of the main science topics that are or have been explored by current and past group members. We hope that it can serve as a tool to get to know our group better, provide new students a launching pad, and senior students a place to summarize their research and gather resources. 
