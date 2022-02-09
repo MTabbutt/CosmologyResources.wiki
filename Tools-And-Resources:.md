@@ -19,3 +19,6 @@
 
 ## Cosmology:
 - Ned Wright's advanced Cosmology calculator: https://astro.ucla.edu/~wright/ACC.html
+
+## Other:
+- PyCCL notation: https://ccl.readthedocs.io/en/latest/source/notation_and_other_cosmological_conventions.html#models
