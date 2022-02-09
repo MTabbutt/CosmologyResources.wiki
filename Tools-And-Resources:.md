@@ -1,4 +1,11 @@
 ## Healpix info and documentation:
-- https://healpy.readthedocs.io/en/latest/
-- https://healsparse.readthedocs.io/en/latest/
-- https://lambda.gsfc.nasa.gov/toolbox/tb_pixelcoords.cfm
+
+
+<img src="https://github.com/MTabbutt/CosmologyResources/blob/main/images/healpix2.png" width=300 align=right>
+
+- Healpy: https://healpy.readthedocs.io/en/latest/
+- Healsparse: https://healsparse.readthedocs.io/en/latest/
+- Healpix: https://healpix.sourceforge.io/
+- Pixel Conversions (see right): # https://lambda.gsfc.nasa.gov/toolbox/tb_pixelcoords.cfm
+
+<img src="https://github.com/MTabbutt/CosmologyResources/blob/main/images/Healpix1.png" width=150 align=right>
