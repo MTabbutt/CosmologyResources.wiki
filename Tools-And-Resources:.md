@@ -8,4 +8,4 @@
 - Healpix: https://healpix.sourceforge.io/
 - Pixel Conversions (see right): # https://lambda.gsfc.nasa.gov/toolbox/tb_pixelcoords.cfm
 
-<img src="https://github.com/MTabbutt/CosmologyResources/blob/main/images/Healpix1.png" width=150 align=right>
+<img src="https://github.com/MTabbutt/CosmologyResources/blob/main/images/Healpix1.png" width=250 align=right>
