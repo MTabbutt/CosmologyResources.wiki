@@ -1,3 +1,8 @@
+## Random:
+- FITS files explanation paper: https://www.aanda.org/articles/aa/full_html/2010/16/aa15362-10/aa15362-10.html
+
+
+
 ## Healpix info and documentation:
 
 
