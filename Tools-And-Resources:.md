@@ -8,6 +8,7 @@
 
 <img src="https://github.com/MTabbutt/CosmologyResources/blob/main/images/healpix2.png" width=300 align=right>
 
+- Healpix primer (PDF): https://healpix.jpl.nasa.gov/pdf/intro.pdf
 - Healpy: https://healpy.readthedocs.io/en/latest/
 - Healsparse: https://healsparse.readthedocs.io/en/latest/
 - Healpix: https://healpix.sourceforge.io/
